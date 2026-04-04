@@ -65,7 +65,7 @@ The model predicts one of the following customer groups:
 
 ## How to Run
 Clone the repository:
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/rezagharahgozli
 cd your-repository-name
 Install the required libraries:
 pip install streamlit numpy pandas joblib scikit-learn
